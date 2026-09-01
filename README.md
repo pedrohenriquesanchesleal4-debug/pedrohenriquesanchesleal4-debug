@@ -53,6 +53,18 @@
 [![npm](https://img.shields.io/badge/npm-izanagi--ai-09090b?style=flat-square&logo=npm&logoColor=white)](https://www.npmjs.com/package/izanagi-ai)
 [![MIT](https://img.shields.io/badge/Licen%C3%A7a-MIT-green?style=flat-square)](https://github.com/pedrohenriquesanchesleal4-debug/izanagi-ai)
 
+### 🚀 [Portfólio v2](https://pedrohsl-portfolio.vercel.app)
+> Meu portfólio profissional: case studies com problema → construção → decisão → resultado, stack completa e experiência real. Tema dark cinematográfico com foco em produto.
+
+[![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)](https://pedrohsl-portfolio.vercel.app)
+[![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)](https://pedrohsl-portfolio.vercel.app)
+
+### ⚖️ [Jurídico IA SaaS](https://juridico-ia-saas.vercel.app/) *(em desenvolvimento)*
+> SaaS jurídico com geração e análise de documentos assistida por IA. Projeto em estágio inicial.
+
+[![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)](https://juridico-ia-saas.vercel.app/)
+[![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)](https://juridico-ia-saas.vercel.app/)
+
 ### 🌾 Faria Hub *(em desenvolvimento)*
 > SaaS B2B para agricultura familiar: cooperativas de produtores (Pronaf V) registram estimativas de safra, um motor de agregação consolida os volumes em lotes por microrregião/cultura/semana, e compradores B2B compram direto da cooperativa — corta o atravessador. RLS em toda tabela, 3 papéis com policies `SECURITY DEFINER`, split de pagamento real (Mercado Pago), TDD com Vitest e E2E real com Playwright contra Supabase. MVP fechado em 4 culturas, ainda não em produção.
 
@@ -92,18 +104,6 @@
 [![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)](https://github.com/pedrohenriquesanchesleal4-debug/Automatizador-de-tabelas)
 [![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)](https://github.com/pedrohenriquesanchesleal4-debug/Automatizador-de-tabelas)
 [![PyAutoGUI](https://img.shields.io/badge/PyAutoGUI-09090b?style=flat-square&logo=python&logoColor=white)](https://github.com/pedrohenriquesanchesleal4-debug/Automatizador-de-tabelas)
-
-### ⚖️ [Jurídico IA SaaS](https://juridico-ia-saas.vercel.app/) *(em desenvolvimento)*
-> SaaS jurídico com geração e análise de documentos assistida por IA. Projeto em estágio inicial.
-
-[![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)](https://juridico-ia-saas.vercel.app/)
-[![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)](https://juridico-ia-saas.vercel.app/)
-
-### 🚀 [Portfólio v2](https://pedrohsl-portfolio.vercel.app)
-> Meu portfólio profissional: case studies com problema → construção → decisão → resultado, stack completa e experiência real. Tema dark cinematográfico com foco em produto.
-
-[![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)](https://pedrohsl-portfolio.vercel.app)
-[![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)](https://pedrohsl-portfolio.vercel.app)
 
 <details>
   <summary><b>📦 Outros repositórios</b></summary>
