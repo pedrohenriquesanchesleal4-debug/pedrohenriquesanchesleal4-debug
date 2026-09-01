@@ -18,7 +18,7 @@
 
 | ⬢ **Desenvolvimento Full-Stack** | ⚡ **Automação & Lógica** |
 |:---|:---|
-| Estudante de **ADS (Análise e Desenvolvimento de Sistemas)**. SaaS multi-tenant, APIs REST e sistemas corporativos em TypeScript, C#, PHP e Laravel. | Automação de processos com Python, Pandas e PyAutoGUI — tarefas manuais viram pipelines (~85% menos tempo gasto). |
+| Estudante de **ADS (Análise e Desenvolvimento de Sistemas)**. SaaS reais em produção — multi-tenant, RLS, TDD e E2E — em TypeScript, C#, PHP e Laravel. | Automação de processos com Python, Pandas e PyAutoGUI — tarefas manuais viram pipelines (~85% menos tempo gasto). |
 
 | 🎬 **Interfaces Cinematográficas** | 🤖 **IA Aplicada & Agentes** |
 |:---|:---|
@@ -29,20 +29,20 @@
 ## <span>//</span> stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind,html,css,nodejs,php,laravel,cs,dotnet,python,postgres,mysql,redis,pandas,docker,git,githubactions,vercel,linux,bash" alt="Stack Icons" width="640">
+  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind,html,css,nodejs,php,laravel,cs,dotnet,python,supabase,postgres,mysql,redis,pandas,docker,git,githubactions,vercel,linux,bash" alt="Stack Icons" width="640">
 </p>
 
 | ⬢ **Frontend** | ⬢ **Backend** |
 |:---|:---|
-| <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"> <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black"> <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white"> <img src="https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white"> <img src="https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white"> <img src="https://img.shields.io/badge/GSAP-88CE02?style=flat-square&logo=greensock&logoColor=black"> | <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white"> <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white"> <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white"> <img src="https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white"> <img src="https://img.shields.io/badge/.NET_8-512BD4?style=flat-square&logo=dotnet&logoColor=white"> <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"> |
+| <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"> <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black"> <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white"> <img src="https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white"> <img src="https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white"> <img src="https://img.shields.io/badge/GSAP-88CE02?style=flat-square&logo=greensock&logoColor=black"> | <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white"> <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white"> <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white"> <img src="https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white"> <img src="https://img.shields.io/badge/.NET_8-512BD4?style=flat-square&logo=dotnet&logoColor=white"> <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"> <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white"> |
 
 | ⬢ **Dados** | ⬢ **IA** |
 |:---|:---|
 | <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"> <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white"> <img src="https://img.shields.io/badge/SQL_Server-A91D22?style=flat-square&logo=microsoftsqlserver&logoColor=white"> <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white"> <img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black"> | <img src="https://img.shields.io/badge/Anthropic-191919?style=flat-square&logo=anthropic&logoColor=white"> <img src="https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white"> <img src="https://img.shields.io/badge/Azure_AI-0078D4?style=flat-square&logo=microsoftazure&logoColor=white"> <img src="https://img.shields.io/badge/opencode-09090b?style=flat-square&logo=openai&logoColor=white"> <img src="https://img.shields.io/badge/Prompt_Engineering-09090b?style=flat-square&logo=openai&logoColor=white"> |
 
-| ⬢ **Ferramentas & DevOps** |
-|:---|
-| <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"> <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white"> <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white"> <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white"> <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black"> <img src="https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white"> |
+| ⬢ **Qualidade & Testes** | ⬢ **Ferramentas & DevOps** |
+|:---|:---|
+| <img src="https://img.shields.io/badge/Zod-3E67B1?style=flat-square&logo=zod&logoColor=white"> <img src="https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white"> <img src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white"> | <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"> <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white"> <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white"> <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white"> <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black"> <img src="https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white"> |
 
 ## <span>//</span> projetos em destaque
 
@@ -52,6 +52,19 @@
 [![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)](https://github.com/pedrohenriquesanchesleal4-debug/izanagi-ai)
 [![npm](https://img.shields.io/badge/npm-izanagi--ai-09090b?style=flat-square&logo=npm&logoColor=white)](https://www.npmjs.com/package/izanagi-ai)
 [![MIT](https://img.shields.io/badge/Licen%C3%A7a-MIT-green?style=flat-square)](https://github.com/pedrohenriquesanchesleal4-debug/izanagi-ai)
+
+### 🌾 Faria Hub
+> SaaS B2B para agricultura familiar: cooperativas de produtores (Pronaf V) registram estimativas de safra, um motor de agregação consolida os volumes em lotes por microrregião/cultura/semana, e compradores B2B compram direto da cooperativa — corta o atravessador. RLS em toda tabela, 3 papéis com policies `SECURITY DEFINER`, split de pagamento real (Mercado Pago), TDD com Vitest e E2E real com Playwright contra Supabase. MVP fechado em 4 culturas.
+
+<img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white"> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"> <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white"> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"> <img src="https://img.shields.io/badge/Zod-3E67B1?style=flat-square&logo=zod&logoColor=white"> <img src="https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white"> <img src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white"> <img src="https://img.shields.io/badge/Mercado_Pago-00B1EA?style=flat-square&logo=mercadopago&logoColor=white">
+
+### 🚗 [JEAPS Motors](https://jeaps-one.vercel.app)
+> Plataforma full-stack para revenda de seminovos em Brasília (desde 2014) — catálogo de estoque, simulador de avaliação de veículo na troca, FAQ gerado por IA a partir do estoque real e painel admin. Site em produção, cliente real, **17 deployments**.
+
+[![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)](https://jeaps-one.vercel.app)
+[![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)](https://jeaps-one.vercel.app)
+[![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)](https://jeaps-one.vercel.app)
+[![IA Aplicada](https://img.shields.io/badge/IA_Aplicada-191919?style=flat-square&logo=anthropic&logoColor=white)](https://jeaps-one.vercel.app)
 
 ### 🌐 [Site Izanagi V2](https://izanagi-ai.vercel.app/)
 > Novo site oficial do framework — principal. Estética Apple-like com glassmorphism, scrollytelling, animações de scroll e micro-interações. Uma experiência, não uma página. ([Repositório GitHub](https://github.com/pedrohenriquesanchesleal4-debug/SiteIzanagiV2))
@@ -68,6 +81,11 @@
 [![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)](https://pulsar-saas.vercel.app)
 [![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)](https://pulsar-saas.vercel.app)
 
+### 🧩 Quiz Forge
+> Extrai questões de arquivos Word e preenche automaticamente em sistemas de prova web via automação de navegador — extração que hoje é manual vira automática.
+
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"> <img src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white">
+
 ### ⚡ [DataFlow Automation](https://github.com/pedrohenriquesanchesleal4-debug/Automatizador-de-tabelas)
 > Automatizador que lê, transforma e escreve dados entre planilhas e sistemas sem intervenção manual — onde não há API, o PyAutoGUI resolve. **~85% menos tempo na tarefa manual original.**
 
@@ -75,27 +93,18 @@
 [![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)](https://github.com/pedrohenriquesanchesleal4-debug/Automatizador-de-tabelas)
 [![PyAutoGUI](https://img.shields.io/badge/PyAutoGUI-09090b?style=flat-square&logo=python&logoColor=white)](https://github.com/pedrohenriquesanchesleal4-debug/Automatizador-de-tabelas)
 
-### 📚 [BookManager](https://github.com/pedrohenriquesanchesleal4-debug/Sistema-de-Cadastro-de-Livros)
-> CRUD completo em C#/.NET 8 com SQL Server: cadastro, consulta, edição, remoção e persistência em banco relacional.
-
-[![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white)](https://github.com/pedrohenriquesanchesleal4-debug/Sistema-de-Cadastro-de-Livros)
-[![.NET 8](https://img.shields.io/badge/.NET_8-512BD4?style=flat-square&logo=dotnet&logoColor=white)](https://github.com/pedrohenriquesanchesleal4-debug/Sistema-de-Cadastro-de-Livros)
-[![SQL Server](https://img.shields.io/badge/SQL_Server-A91D22?style=flat-square&logo=microsoftsqlserver&logoColor=white)](https://github.com/pedrohenriquesanchesleal4-debug/Sistema-de-Cadastro-de-Livros)
-
-### 🚀 [Portfólio v2](https://pedrohsl-portfolio.vercel.app)
-> Meu portfólio profissional: case studies com problema → construção → decisão → resultado, stack completa e experiência real. Tema dark cinematográfico com foco em produto.
-
-[![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)](https://pedrohsl-portfolio.vercel.app)
-[![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)](https://pedrohsl-portfolio.vercel.app)
-
 <details>
   <summary><b>📦 Outros repositórios</b></summary>
 
+  - **BookManager** — CRUD completo em C#/.NET 8 com SQL Server ([repo](https://github.com/pedrohenriquesanchesleal4-debug/Sistema-de-Cadastro-de-Livros))
+  - **Portfólio v2** — case studies com problema → construção → decisão → resultado ([pedrohsl-portfolio.vercel.app](https://pedrohsl-portfolio.vercel.app))
+  - **Jurídico IA SaaS** — SaaS jurídico com IA, em desenvolvimento (Next.js + TypeScript)
   - **SiteIzanagi** — versão anterior do site do Izanagi ([izanagi-dun.vercel.app](https://izanagi-dun.vercel.app/))
   - **ContasPHP** — sistema de contas em PHP
   - **Calculadora-Simples** — calculadora com operações básicas e decimais em C#/.NET 8
   - **Verificador-de-numeros-impares-ou-pares** — verificador par/ímpar em C#/.NET 8
-  - **Portfólio v1/v2** — primeiras versões do portfólio
+  - **Portfólio v1** — primeira versão do portfólio
+  - **memoriaIzanagi, barberSaas, FrameworkNexusSkills, FrameworkNexus** — repositórios privados em desenvolvimento
 
 </details>
 
