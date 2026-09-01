@@ -53,8 +53,8 @@
 [![npm](https://img.shields.io/badge/npm-izanagi--ai-09090b?style=flat-square&logo=npm&logoColor=white)](https://www.npmjs.com/package/izanagi-ai)
 [![MIT](https://img.shields.io/badge/Licen%C3%A7a-MIT-green?style=flat-square)](https://github.com/pedrohenriquesanchesleal4-debug/izanagi-ai)
 
-### 🌾 Faria Hub
-> SaaS B2B para agricultura familiar: cooperativas de produtores (Pronaf V) registram estimativas de safra, um motor de agregação consolida os volumes em lotes por microrregião/cultura/semana, e compradores B2B compram direto da cooperativa — corta o atravessador. RLS em toda tabela, 3 papéis com policies `SECURITY DEFINER`, split de pagamento real (Mercado Pago), TDD com Vitest e E2E real com Playwright contra Supabase. MVP fechado em 4 culturas.
+### 🌾 Faria Hub *(em desenvolvimento)*
+> SaaS B2B para agricultura familiar: cooperativas de produtores (Pronaf V) registram estimativas de safra, um motor de agregação consolida os volumes em lotes por microrregião/cultura/semana, e compradores B2B compram direto da cooperativa — corta o atravessador. RLS em toda tabela, 3 papéis com policies `SECURITY DEFINER`, split de pagamento real (Mercado Pago), TDD com Vitest e E2E real com Playwright contra Supabase. MVP fechado em 4 culturas, ainda não em produção.
 
 <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white"> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"> <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white"> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"> <img src="https://img.shields.io/badge/Zod-3E67B1?style=flat-square&logo=zod&logoColor=white"> <img src="https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white"> <img src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white"> <img src="https://img.shields.io/badge/Mercado_Pago-00B1EA?style=flat-square&logo=mercadopago&logoColor=white">
 
