@@ -70,13 +70,13 @@
 
 <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white"> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"> <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white"> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"> <img src="https://img.shields.io/badge/Zod-3E67B1?style=flat-square&logo=zod&logoColor=white"> <img src="https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white"> <img src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white"> <img src="https://img.shields.io/badge/Mercado_Pago-00B1EA?style=flat-square&logo=mercadopago&logoColor=white">
 
-### 🚗 [JEAPS Motors](https://jeaps-one.vercel.app)
+### 🚗 [JEAPS Motors](https://jeapsgroup.vercel.app/)
 > Plataforma full-stack para revenda de seminovos em Brasília (desde 2014) — catálogo de estoque, simulador de avaliação de veículo na troca, FAQ gerado por IA a partir do estoque real e painel admin. Site em produção, cliente real, **17 deployments**.
 
-[![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)](https://jeaps-one.vercel.app)
-[![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)](https://jeaps-one.vercel.app)
-[![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)](https://jeaps-one.vercel.app)
-[![IA Aplicada](https://img.shields.io/badge/IA_Aplicada-191919?style=flat-square&logo=anthropic&logoColor=white)](https://jeaps-one.vercel.app)
+[![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)](https://jeapsgroup.vercel.app/)
+[![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)](https://jeapsgroup.vercel.app/)
+[![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)](https://jeapsgroup.vercel.app/)
+[![IA Aplicada](https://img.shields.io/badge/IA_Aplicada-191919?style=flat-square&logo=anthropic&logoColor=white)](https://jeapsgroup.vercel.app/)
 
 ### 🌐 [Site Izanagi V2](https://izanagi-ai.vercel.app/)
 > Novo site oficial do framework — principal. Estética Apple-like com glassmorphism, scrollytelling, animações de scroll e micro-interações. Uma experiência, não uma página. ([Repositório GitHub](https://github.com/pedrohenriquesanchesleal4-debug/SiteIzanagiV2))
