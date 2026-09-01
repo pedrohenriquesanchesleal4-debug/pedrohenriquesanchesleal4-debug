@@ -93,12 +93,17 @@
 [![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)](https://github.com/pedrohenriquesanchesleal4-debug/Automatizador-de-tabelas)
 [![PyAutoGUI](https://img.shields.io/badge/PyAutoGUI-09090b?style=flat-square&logo=python&logoColor=white)](https://github.com/pedrohenriquesanchesleal4-debug/Automatizador-de-tabelas)
 
+### ⚖️ [Jurídico IA SaaS](https://juridico-ia-saas.vercel.app/) *(em desenvolvimento)*
+> SaaS jurídico com geração e análise de documentos assistida por IA. Projeto em estágio inicial.
+
+[![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)](https://juridico-ia-saas.vercel.app/)
+[![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)](https://juridico-ia-saas.vercel.app/)
+
 <details>
   <summary><b>📦 Outros repositórios</b></summary>
 
   - **BookManager** — CRUD completo em C#/.NET 8 com SQL Server ([repo](https://github.com/pedrohenriquesanchesleal4-debug/Sistema-de-Cadastro-de-Livros))
   - **Portfólio v2** — case studies com problema → construção → decisão → resultado ([pedrohsl-portfolio.vercel.app](https://pedrohsl-portfolio.vercel.app))
-  - **[Jurídico IA SaaS](https://juridico-ia-saas.vercel.app/)** — SaaS jurídico com IA, em desenvolvimento (Next.js + TypeScript)
   - **SiteIzanagi** — versão anterior do site do Izanagi ([izanagi-dun.vercel.app](https://izanagi-dun.vercel.app/))
   - **ContasPHP** — sistema de contas em PHP
   - **Calculadora-Simples** — calculadora com operações básicas e decimais em C#/.NET 8
