@@ -99,11 +99,16 @@
 [![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)](https://juridico-ia-saas.vercel.app/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)](https://juridico-ia-saas.vercel.app/)
 
+### 🚀 [Portfólio v2](https://pedrohsl-portfolio.vercel.app)
+> Meu portfólio profissional: case studies com problema → construção → decisão → resultado, stack completa e experiência real. Tema dark cinematográfico com foco em produto.
+
+[![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)](https://pedrohsl-portfolio.vercel.app)
+[![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)](https://pedrohsl-portfolio.vercel.app)
+
 <details>
   <summary><b>📦 Outros repositórios</b></summary>
 
   - **BookManager** — CRUD completo em C#/.NET 8 com SQL Server ([repo](https://github.com/pedrohenriquesanchesleal4-debug/Sistema-de-Cadastro-de-Livros))
-  - **Portfólio v2** — case studies com problema → construção → decisão → resultado ([pedrohsl-portfolio.vercel.app](https://pedrohsl-portfolio.vercel.app))
   - **SiteIzanagi** — versão anterior do site do Izanagi ([izanagi-dun.vercel.app](https://izanagi-dun.vercel.app/))
   - **ContasPHP** — sistema de contas em PHP
   - **Calculadora-Simples** — calculadora com operações básicas e decimais em C#/.NET 8
