@@ -98,7 +98,7 @@
 
   - **BookManager** — CRUD completo em C#/.NET 8 com SQL Server ([repo](https://github.com/pedrohenriquesanchesleal4-debug/Sistema-de-Cadastro-de-Livros))
   - **Portfólio v2** — case studies com problema → construção → decisão → resultado ([pedrohsl-portfolio.vercel.app](https://pedrohsl-portfolio.vercel.app))
-  - **Jurídico IA SaaS** — SaaS jurídico com IA, em desenvolvimento (Next.js + TypeScript)
+  - **[Jurídico IA SaaS](https://juridico-ia-saas.vercel.app/)** — SaaS jurídico com IA, em desenvolvimento (Next.js + TypeScript)
   - **SiteIzanagi** — versão anterior do site do Izanagi ([izanagi-dun.vercel.app](https://izanagi-dun.vercel.app/))
   - **ContasPHP** — sistema de contas em PHP
   - **Calculadora-Simples** — calculadora com operações básicas e decimais em C#/.NET 8
