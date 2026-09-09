@@ -22,7 +22,7 @@
 
 | 🎬 **Interfaces Cinematográficas** | 🤖 **IA Aplicada & Agentes** |
 |:---|:---|
-| Estética moderna: dark mode, glassmorphism, scrollytelling, WebGL e micro-interações que transformam interfaces em experiências. | Frameworks de agentes, engenharia de prompt e Azure AI aplicados ao produto — do assistente de código ao runtime autônomo. |
+| Estética moderna: dark mode, glassmorphism, scrollytelling, WebGL e micro-interações que transformam interfaces em experiências. | Frameworks de agentes, engenharia de prompt, RAG, automações com IA e Azure AI aplicados ao produto — do assistente de código ao runtime autônomo. |
 
 <img src="https://raw.githubusercontent.com/pedrohenriquesanchesleal4-debug/pedrohenriquesanchesleal4-debug/main/assets/agents.svg" alt="Izanagi Agent Swarm" width="780">
 
