@@ -1,0 +1,30 @@
+# >>> izanagi (gerado por `izanagi init`; edite fora deste bloco)
+# segredos: nunca commitar
+.env
+.env.*
+!.env.example
+!.env.sample
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+service-account*.json
+.npmrc
+.claude/settings.local.json
+# artefatos do framework Izanagi e adaptadores de CLI (regenerados por `izanagi init`)
+.agents/
+.izanagi/
+.opencode/
+.kimi/
+.cursor/rules/izanagi-*
+AGENTS.md
+SYSTEM.md
+RULES.md
+CLAUDE.md
+GEMINI.md
+kimi.md
+.github/copilot-instructions.md
+opencode.json
+.claude/settings.json
+# <<< izanagi
