@@ -18,11 +18,11 @@
 
 | ⬢ **Desenvolvimento Full-Stack** | ⚡ **Automação & Lógica** |
 |:---|:---|
-| Estudante de **ADS (Análise e Desenvolvimento de Sistemas)**. SaaS reais em produção — multi-tenant, RLS, TDD e E2E — em TypeScript, C#, PHP e Laravel. | Automação de processos com Python, Pandas e PyAutoGUI — tarefas manuais viram pipelines (~85% menos tempo gasto). |
+| Estudante de **ADS (Análise e Desenvolvimento de Sistemas)**. SaaS reais em produção - multi-tenant, RLS, TDD e E2E - em TypeScript, C#, PHP e Laravel. | Automação de processos com Python, Pandas e PyAutoGUI - tarefas manuais viram pipelines (~85% menos tempo gasto). |
 
 | 🎬 **Interfaces Cinematográficas** | 🤖 **IA Aplicada & Agentes** |
 |:---|:---|
-| Estética moderna: dark mode, glassmorphism, scrollytelling, WebGL e micro-interações que transformam interfaces em experiências. | Frameworks de agentes, engenharia de prompt, RAG, automações com IA e Azure AI aplicados ao produto — do assistente de código ao runtime autônomo. |
+| Estética moderna: dark mode, glassmorphism, scrollytelling, WebGL e micro-interações que transformam interfaces em experiências. | Frameworks de agentes, engenharia de prompt, RAG, automações com IA e Azure AI aplicados ao produto - do assistente de código ao runtime autônomo. |
 
 <img src="https://raw.githubusercontent.com/pedrohenriquesanchesleal4-debug/pedrohenriquesanchesleal4-debug/main/assets/agents.svg" alt="Izanagi Agent Swarm" width="780">
 
@@ -47,7 +47,7 @@
 ## <span>//</span> projetos em destaque
 
 ### ⬢ [Izanagi AI](https://github.com/pedrohenriquesanchesleal4-debug/izanagi-ai)
-> Framework open source de engenharia de software orientada por agentes de IA. Não é wrapper de prompt: é um runtime que transforma tarefas em contratos, roteia por papel, executa em grafo, verifica por evidência e recupera de falha — com memória entre sessões e execução sem API key via CLI de agente autenticado. **23 agentes especializados, 106 skills (catálogo v2), topologia poliglota (TS · Rust · Go · Python), v3.24.30 no npm, MIT.**
+> Framework open source de engenharia de software orientada por agentes de IA. Não é wrapper de prompt: é um runtime que transforma tarefas em contratos, roteia por papel, executa em grafo, verifica por evidência e recupera de falha - com memória entre sessões e execução sem API key via CLI de agente autenticado. **23 agentes especializados, 106 skills (catálogo v2), topologia poliglota (TS · Rust · Go · Python), v3.24.30 no npm, MIT.**
 
 [![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)](https://github.com/pedrohenriquesanchesleal4-debug/izanagi-ai)
 [![npm](https://img.shields.io/npm/v/izanagi-ai?style=flat-square&label=npm&color=09090b&logo=npm&logoColor=white)](https://www.npmjs.com/package/izanagi-ai)
@@ -67,14 +67,14 @@
 [![IA Aplicada](https://img.shields.io/badge/IA_Aplicada-191919?style=flat-square&logo=anthropic&logoColor=white)](https://hypex-hunter.vercel.app/)
 
 ### 🍔 [Hypex Eco](https://hypex-eco.vercel.app/)
-> Agentes de IA, automação empresarial e sistemas sob medida para restaurantes, imobiliárias e empresas de serviço — com destaque para a experiência de **[Cardápio 3D (Brasa & Miolo)](https://hypex-eco.vercel.app/cardapio/brasa-e-miolo)**, com visualização interativa dos pratos, escolha de adicionais e envio direto do pedido pelo WhatsApp.
+> Agentes de IA, automação empresarial e sistemas sob medida para restaurantes, imobiliárias e empresas de serviço - com destaque para a experiência de **[Cardápio 3D (Brasa & Miolo)](https://hypex-eco.vercel.app/cardapio/brasa-e-miolo)**, com visualização interativa dos pratos, escolha de adicionais e envio direto do pedido pelo WhatsApp.
 
 [![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)](https://hypex-eco.vercel.app/)
 [![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white)](https://hypex-eco.vercel.app/cardapio/brasa-e-miolo)
 [![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)](https://hypex-eco.vercel.app/)
 
 ### 💬 [CortanIA](https://cortan-ia.vercel.app/)
-> Projeto iniciado em contexto acadêmico e evoluído para uma proposta de SaaS de atendimento pelo WhatsApp e automação comercial com IA — responde clientes usando os dados da empresa e permite handoff imediato para a equipe humana quando necessário.
+> Projeto iniciado em contexto acadêmico e evoluído para uma proposta de SaaS de atendimento pelo WhatsApp e automação comercial com IA - responde clientes usando os dados da empresa e permite handoff imediato para a equipe humana quando necessário.
 
 [![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)](https://cortan-ia.vercel.app/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)](https://cortan-ia.vercel.app/)
@@ -88,12 +88,12 @@
 [![RAG](https://img.shields.io/badge/RAG-09090b?style=flat-square&logo=openai&logoColor=white)](https://juridico-ia-saas.vercel.app/)
 
 ### 🌾 Faria Hub *(em desenvolvimento)*
-> SaaS B2B para agricultura familiar: cooperativas de produtores (Pronaf V) registram estimativas de safra, um motor de agregação consolida os volumes em lotes por microrregião/cultura/semana, e compradores B2B compram direto da cooperativa — corta o atravessador. RLS em toda tabela, 3 papéis com policies `SECURITY DEFINER`, split de pagamento real (Mercado Pago), TDD com Vitest e E2E real com Playwright contra Supabase. MVP fechado em 4 culturas, ainda não em produção.
+> SaaS B2B para agricultura familiar: cooperativas de produtores (Pronaf V) registram estimativas de safra, um motor de agregação consolida os volumes em lotes por microrregião/cultura/semana, e compradores B2B compram direto da cooperativa - corta o atravessador. RLS em toda tabela, 3 papéis com policies `SECURITY DEFINER`, split de pagamento real (Mercado Pago), TDD com Vitest e E2E real com Playwright contra Supabase. MVP fechado em 4 culturas, ainda não em produção.
 
 <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white"> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"> <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white"> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"> <img src="https://img.shields.io/badge/Zod-3E67B1?style=flat-square&logo=zod&logoColor=white"> <img src="https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white"> <img src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white"> <img src="https://img.shields.io/badge/Mercado_Pago-00B1EA?style=flat-square&logo=mercadopago&logoColor=white">
 
 ### 🚗 [JEAPS Motors](https://jeapsgroup.vercel.app/)
-> Plataforma full-stack para revenda de seminovos em Brasília (desde 2014) — catálogo de estoque, simulador de avaliação de veículo na troca, FAQ gerado por IA a partir do estoque real e painel admin. Site em produção, cliente real, **17 deployments**.
+> Plataforma full-stack para revenda de seminovos em Brasília (desde 2014) - catálogo de estoque, simulador de avaliação de veículo na troca, FAQ gerado por IA a partir do estoque real e painel admin. Site em produção, cliente real, **17 deployments**.
 
 [![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)](https://jeapsgroup.vercel.app/)
 [![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)](https://jeapsgroup.vercel.app/)
@@ -101,7 +101,7 @@
 [![IA Aplicada](https://img.shields.io/badge/IA_Aplicada-191919?style=flat-square&logo=anthropic&logoColor=white)](https://jeapsgroup.vercel.app/)
 
 ### 🌐 [Site Izanagi V2](https://izanagi-ai.vercel.app/)
-> Novo site oficial do framework — principal. Estética Apple-like com glassmorphism, scrollytelling, animações de scroll e micro-interações. Uma experiência, não uma página. ([Repositório GitHub](https://github.com/pedrohenriquesanchesleal4-debug/SiteIzanagiV2))
+> Novo site oficial do framework - principal. Estética Apple-like com glassmorphism, scrollytelling, animações de scroll e micro-interações. Uma experiência, não uma página. ([Repositório GitHub](https://github.com/pedrohenriquesanchesleal4-debug/SiteIzanagiV2))
 
 [![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)](https://izanagi-ai.vercel.app/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)](https://izanagi-ai.vercel.app/)
@@ -116,12 +116,12 @@
 [![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)](https://pulsar-saas.vercel.app)
 
 ### 🧩 Quiz Forge
-> Extrai questões de arquivos Word e preenche automaticamente em sistemas de prova web via automação de navegador — extração que hoje é manual vira automática.
+> Extrai questões de arquivos Word e preenche automaticamente em sistemas de prova web via automação de navegador - extração que hoje é manual vira automática.
 
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"> <img src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white">
 
 ### ⚡ [DataFlow Automation](https://github.com/pedrohenriquesanchesleal4-debug/Automatizador-de-tabelas)
-> Automatizador que lê, transforma e escreve dados entre planilhas e sistemas sem intervenção manual — onde não há API, o PyAutoGUI resolve. **~85% menos tempo na tarefa manual original.**
+> Automatizador que lê, transforma e escreve dados entre planilhas e sistemas sem intervenção manual - onde não há API, o PyAutoGUI resolve. **~85% menos tempo na tarefa manual original.**
 
 [![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)](https://github.com/pedrohenriquesanchesleal4-debug/Automatizador-de-tabelas)
 [![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)](https://github.com/pedrohenriquesanchesleal4-debug/Automatizador-de-tabelas)
@@ -130,19 +130,19 @@
 <details>
   <summary><b>📦 Outros repositórios</b></summary>
 
-  - **BookManager** — CRUD completo em C#/.NET 8 com SQL Server ([repo](https://github.com/pedrohenriquesanchesleal4-debug/Sistema-de-Cadastro-de-Livros))
-  - **SiteIzanagi** — versão anterior do site do Izanagi ([izanagi-dun.vercel.app](https://izanagi-dun.vercel.app/))
-  - **ContasPHP** — sistema de contas em PHP
-  - **Calculadora-Simples** — calculadora com operações básicas e decimais em C#/.NET 8
-  - **Verificador-de-numeros-impares-ou-pares** — verificador par/ímpar em C#/.NET 8
-  - **Portfólio v1** — primeira versão do portfólio
-  - **memoriaIzanagi, barberSaas, FrameworkNexusSkills, FrameworkNexus** — repositórios privados em desenvolvimento
+  - **BookManager** - CRUD completo em C#/.NET 8 com SQL Server ([repo](https://github.com/pedrohenriquesanchesleal4-debug/Sistema-de-Cadastro-de-Livros))
+  - **SiteIzanagi** - versão anterior do site do Izanagi ([izanagi-dun.vercel.app](https://izanagi-dun.vercel.app/))
+  - **ContasPHP** - sistema de contas em PHP
+  - **Calculadora-Simples** - calculadora com operações básicas e decimais em C#/.NET 8
+  - **Verificador-de-numeros-impares-ou-pares** - verificador par/ímpar em C#/.NET 8
+  - **Portfólio v1** - primeira versão do portfólio
+  - **memoriaIzanagi, barberSaas, FrameworkNexusSkills, FrameworkNexus** - repositórios privados em desenvolvimento
 
 </details>
 
 ## <span>//</span> experiência & formação
 
-### 💼 Estagiário de Tecnologia da Informação — ANASPS *(desde julho de 2026)*
+### 💼 Estagiário de Tecnologia da Informação - ANASPS *(desde julho de 2026)*
 > Desenvolvimento e manutenção de sistemas corporativos web: front-end reativo em React/TypeScript, APIs RESTful em PHP/Laravel, modelagem e otimização de consultas em MySQL, diagnóstico de bugs em produção e Git/GitHub no fluxo diário.
 
 [![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)](https://www.linkedin.com/in/pedro-henrique-sanches-leal-a7a721278)
@@ -151,14 +151,14 @@
 [![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)](https://www.linkedin.com/in/pedro-henrique-sanches-leal-a7a721278)
 [![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)](https://www.linkedin.com/in/pedro-henrique-sanches-leal-a7a721278)
 
-### 🎓 Análise e Desenvolvimento de Sistemas — Universidade Católica de Brasília (UCB)
+### 🎓 Análise e Desenvolvimento de Sistemas - Universidade Católica de Brasília (UCB)
 > Graduação em andamento · **Bolsista ProUni**.
 
 ## <span>//</span> certificações
 
-- 🎓 **Azure AI Fundamentals (AI-900)** — Microsoft Certified
-- 🎓 **Trilhas Inovação & Gestão e IA (116h)** — Alura: Scrum, Kanban, Engenharia de Prompt para IA Generativa
-- 🎓 **AI Fluency** — Anthropic: Claude Platform 101 & Claude Code 101 · Santander · Bradesco (Power BI, SQL, Web)
+- 🎓 **Azure AI Fundamentals (AI-900)** - Microsoft Certified
+- 🎓 **Trilhas Inovação & Gestão e IA (116h)** - Alura: Scrum, Kanban, Engenharia de Prompt para IA Generativa
+- 🎓 **AI Fluency** - Anthropic: Claude Platform 101 & Claude Code 101 · Santander · Bradesco (Power BI, SQL, Web)
 
 ## <span>//</span> métricas
 
@@ -185,6 +185,6 @@
 
 <div align="center">
 
-*⬢ const craft = discipline + architecture + taste — nunca "cara de IA"*
+*⬢ const craft = discipline + architecture + taste - nunca "cara de IA"*
 
 </div>
