@@ -7,6 +7,7 @@ on:
   push:
     branches: [main]
     paths: [".github/workflows/snake.yml"]
+  # roda também no push que muda o próprio workflow
 
 permissions:
   contents: write
@@ -20,8 +21,7 @@ jobs:
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/contrib-light.svg?color_snake=#E04812&color_dots=#ebe7de,#f6c6b0,#f09a74,#e86a3a,#E04812
-            dist/contrib-dark.svg?color_snake=#FF5B23&color_dots=#1c1b19,#4a2316,#7d321a,#c2441d,#FF5B23
+            dist/contrib-blueprint.svg?color_snake=#FFC23D&color_dots=#133472,#3D5E9C,#7C96C8,#C9D6EE,#FFC23D&color_dot_border=#0A1F45&color_background=#0A1F45
 
       - uses: crazy-max/ghaction-github-pages@v4
         with:
