@@ -154,11 +154,14 @@
 ### 🎓 Análise e Desenvolvimento de Sistemas - Universidade Católica de Brasília (UCB)
 > Graduação em andamento · **Bolsista ProUni**.
 
-## <span>//</span> certificações
+## <span>//</span> Certificados
 
-- 🎓 **Azure AI Fundamentals (AI-900)** - Microsoft Certified
-- 🎓 **Trilhas Inovação & Gestão e IA (116h)** - Alura: Scrum, Kanban, Engenharia de Prompt para IA Generativa
-- 🎓 **AI Fluency** - Anthropic: Claude Platform 101 & Claude Code 101 · Santander · Bradesco (Power BI, SQL, Web)
+Alura / Santander Imersão Digital: Trilhas Inovação & Gestão e Inteligência Artificial (116h): Scrum, Kanban, Gestão
+Ágil, Comunicação, Oratória, Engenharia de Prompt para IA Generativa
+Fundação Bradesco: Análise de Dados com Power BI; Administração de Banco de Dados Relacional; Desenvolvimento
+Web Completo (HTML, CSS e JavaScript); Fundamentos de TI: Hardware e Software , Fundamentos Azure AI
+Trilhas Católica (UCB): Engenharia de Prompt (Nível Básico) , CBL, Git e GitHub e Metodologias Ágeis
+Anthropic: AI Fluency: Framework & Foundations; Claude Platform 101; Claude Code 101
 
 ## <span>//</span> métricas
 
